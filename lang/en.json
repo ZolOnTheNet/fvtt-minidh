@@ -1,0 +1,54 @@
+{
+  "MINIDH": {
+    "Settings": {
+      "TraitSet": {
+        "Name": "Trait set",
+        "Hint": "Option A: native Daggerheart labels. Option B: D&D/SD labels (STR, DEX, CON…). Reloads the page.",
+        "OptionA": "A — Daggerheart traits (Agility, Strength, Finesse, Instinct, Presence, Knowledge)",
+        "OptionB": "B — D&D/SD traits (STR, DEX, CON, INT, WIS, CHA)"
+      },
+      "TraitMapping": {
+        "Name": "Trait correspondence table",
+        "Hint": "Mapping between DH slots and D&D/SD labels (JSON, editable via console)."
+      },
+      "ConFallback": {
+        "Name": "CON fallback",
+        "Hint": "CON has no direct Daggerheart equivalent. Choose which DH trait is used for CON rolls.",
+        "Strength": "Strength",
+        "Instinct": "Instinct",
+        "Fixed":    "Fixed value (+0)"
+      },
+      "XpTierTable": {
+        "Name": "XP → Tier table"
+      }
+    },
+    "Traits": {
+      "A": {
+        "agility":   "Agility",
+        "strength":  "Strength",
+        "finesse":   "Finesse",
+        "instinct":  "Instinct",
+        "presence":  "Presence",
+        "knowledge": "Knowledge"
+      },
+      "B": {
+        "agility":   "DEX",
+        "strength":  "STR",
+        "finesse":   "DEX",
+        "instinct":  "WIS",
+        "presence":  "CHA",
+        "knowledge": "INT"
+      }
+    },
+    "Load": {
+      "Title":    "Equipment (LOAD)",
+      "Capacity": "Capacity",
+      "Empty":    "No equipment discovered yet"
+    },
+    "Magic": {
+      "Title":     "Magic",
+      "Available": "Available spells",
+      "Spent":     "Spent spells"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<section class="minidh-load">
+  <h3>{{localize "MINIDH.Load.Title"}}</h3>
+  <div class="load-header">
+    <span>{{localize "MINIDH.Load.Capacity"}} : {{capacity}}</span>
+  </div>
+  <ul class="load-slots">
+    {{#each slots}}
+      <li class="load-slot" data-slot-index="{{@index}}">
+        <span class="slot-name">{{this.nom}}</span>
+        <span class="slot-dice">{{this.des}}</span>
+      </li>
+    {{else}}
+      <li class="load-empty">{{localize "MINIDH.Load.Empty"}}</li>
+    {{/each}}
+  </ul>
+</section>

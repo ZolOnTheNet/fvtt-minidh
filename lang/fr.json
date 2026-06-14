@@ -1,0 +1,54 @@
+{
+  "MINIDH": {
+    "Settings": {
+      "TraitSet": {
+        "Name": "Jeu de traits",
+        "Hint": "Option A : labels Daggerheart natifs. Option B : labels D&D/SD (FOR, DEX, CON…). Recharge la page.",
+        "OptionA": "A — Traits Daggerheart (Agilité, Force, Finesse, Instinct, Présence, Savoir)",
+        "OptionB": "B — Traits D&D/SD (FOR, DEX, CON, INT, SAG, CHA)"
+      },
+      "TraitMapping": {
+        "Name": "Table de correspondance traits",
+        "Hint": "Correspondance entre les slots DH et les libellés D&D/SD (JSON, éditable via la console)."
+      },
+      "ConFallback": {
+        "Name": "Repli CON",
+        "Hint": "CON n'a pas d'équivalent Daggerheart direct. Choisissez le trait DH utilisé pour les jets de CON.",
+        "Strength": "Force",
+        "Instinct": "Instinct",
+        "Fixed":    "Valeur fixe (+0)"
+      },
+      "XpTierTable": {
+        "Name": "Table XP → Palier"
+      }
+    },
+    "Traits": {
+      "A": {
+        "agility":   "Agilité",
+        "strength":  "Force",
+        "finesse":   "Finesse",
+        "instinct":  "Instinct",
+        "presence":  "Présence",
+        "knowledge": "Savoir"
+      },
+      "B": {
+        "agility":   "DEX",
+        "strength":  "FOR",
+        "finesse":   "DEX",
+        "instinct":  "SAG",
+        "presence":  "CHA",
+        "knowledge": "INT"
+      }
+    },
+    "Load": {
+      "Title":    "Équipement (LOAD)",
+      "Capacity": "Capacité",
+      "Empty":    "Aucun équipement découvert"
+    },
+    "Magic": {
+      "Title":     "Magie",
+      "Available": "Sorts disponibles",
+      "Spent":     "Sorts épuisés"
+    }
+  }
+}

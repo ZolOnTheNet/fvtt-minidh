@@ -1,0 +1,72 @@
+/* miniDH — styles des sections injectées dans la feuille Foundryborne */
+
+.minidh-load,
+.minidh-magic {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--color-border-light-secondary, #888);
+  border-radius: 4px;
+}
+
+.minidh-load h3,
+.minidh-magic h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* LOAD */
+.load-slots {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.load-slot {
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 0;
+  border-bottom: 1px solid var(--color-border-light-tertiary, #ddd);
+}
+
+.load-slot:last-child {
+  border-bottom: none;
+}
+
+.load-empty,
+.spell-empty {
+  color: var(--color-text-light-secondary, #999);
+  font-style: italic;
+}
+
+/* Magie */
+.spell-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.spells-available h4,
+.spells-spent h4 {
+  font-size: 0.85rem;
+  margin: 0 0 0.25rem;
+  font-weight: bold;
+}
+
+.spells-available ul,
+.spells-spent ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.spells-available li,
+.spells-spent li {
+  padding: 2px 0;
+}
+
+.spells-spent li {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
