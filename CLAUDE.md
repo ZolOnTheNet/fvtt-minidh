@@ -37,8 +37,8 @@ tools/                   Convertisseurs de données hors-runtime (stubs)
 | Jeu de traits | Option A (DH) ou B (D&D/SD) — réglage monde, relabel par i18n |
 | Progression | Paliers T1-T4, XP/10, table xpTierTable en config (pas en dur) |
 | Améliorations | Free-pick DH, 2/niveau, slots limitant la répétition |
-| LOAD | Inventaire à slots, équipement découvert en jeu, stocké en flags |
-| Magie | À perte de sort (jet raté = sort épuisé), hook sur jet de dualité |
+| LOAD | Inventaire à slots, équipement découvert en jeu, stocké en flags. Dés consommables d20→d12→d10→d8→d6→d4→épuisé, descente d'un cran sur un seuil configurable (setting monde, défaut 1-2) |
+| Magie | Système hybride PM + perte de sort (brouillon complet retenu). Jauge PM séparée du Stress, overflow vers Stress à 0 PM. Échec Peur = sort perdu jusqu'au repos long ; Échec Espoir = rien. Dé Espoir = 1 = fumble quel que soit le résultat global → table de contre-coup d100. Récupération : repos court (1d4+Palier réparti sorts/PM/Stress), repos long (tout), récupération active en jeu (dépense PM + jet vs Difficulté du sort). Détail complet : `F:\MesDocs\JDR\DaggerHeart\extensions\Projet_miniDH\DocsProjets\miniDH_magie_regles_draft.md`. Hook sur jet de dualité. |
 
 ## Système Foundryborne — points d'injection
 

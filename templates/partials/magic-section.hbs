@@ -1,25 +1,54 @@
 <section class="minidh-magic">
   <h3>{{localize "MINIDH.Magic.Title"}}</h3>
-  <div class="spell-columns">
-    <div class="spells-available">
-      <h4>{{localize "MINIDH.Magic.Available"}}</h4>
-      <ul>
-        {{#each available}}
-          <li data-spell="{{this}}">{{this}}</li>
-        {{else}}
-          <li class="spell-empty">—</li>
-        {{/each}}
-      </ul>
-    </div>
-    <div class="spells-spent">
-      <h4>{{localize "MINIDH.Magic.Spent"}}</h4>
-      <ul>
-        {{#each spent}}
-          <li data-spell="{{this}}">{{this}}</li>
-        {{else}}
-          <li class="spell-empty">—</li>
-        {{/each}}
-      </ul>
-    </div>
+
+  <div class="pm-gauge">
+    <label>{{localize "MINIDH.Magic.PM"}}</label>
+    <input type="number" class="minidh-pm-value" value="{{pm.value}}" min="0"> / <input type="number" class="minidh-pm-max" value="{{pm.max}}" min="0">
+    <button type="button" class="minidh-pm-spontaneous" data-tooltip="{{localize 'MINIDH.Magic.SpontaneousTooltip'}}">
+      <i class="fa-solid fa-bolt"></i> {{localize "MINIDH.Magic.Spontaneous"}}
+    </button>
+  </div>
+
+  <ul class="spell-list">
+    {{#each spells}}
+      <li class="spell-row {{#if this.perdu}}perdu{{/if}}" data-spell-index="{{@index}}">
+        <span class="spell-name">{{this.nom}}</span>
+        <span class="spell-cost">{{this.coutPM}} PM · Diff. {{this.difficulte}}</span>
+        <span class="spell-status">
+          {{#if this.perdu}}
+            {{localize "MINIDH.Magic.Lost"}}
+            <button type="button" class="minidh-spell-recover" data-spell-index="{{@index}}">
+              {{localize "MINIDH.Magic.RecoverActive"}}
+            </button>
+          {{else}}
+            {{localize "MINIDH.Magic.Available"}}
+          {{/if}}
+        </span>
+        <a class="minidh-spell-remove" data-spell-index="{{@index}}" data-tooltip="{{localize 'MINIDH.Load.RemoveTooltip'}}">
+          <i class="fa-solid fa-trash"></i>
+        </a>
+      </li>
+    {{else}}
+      <li class="spell-empty">{{localize "MINIDH.Magic.NoSpells"}}</li>
+    {{/each}}
+  </ul>
+
+  <form class="minidh-spell-add">
+    <input type="text" name="nom" placeholder="{{localize 'MINIDH.Magic.NewSpellName'}}" required>
+    <input type="number" name="coutPM" placeholder="PM" min="0" value="1" style="width:3.5em">
+    <input type="number" name="difficulte" placeholder="{{localize 'MINIDH.Magic.Difficulty'}}" min="1" value="12" style="width:3.5em">
+    <select name="itemId">
+      <option value="">{{localize "MINIDH.Magic.NoLinkedCard"}}</option>
+      {{#each loadoutItems}}
+        <option value="{{this.id}}">{{this.name}}</option>
+      {{/each}}
+    </select>
+    <button type="submit">{{localize "MINIDH.Load.Add"}}</button>
+  </form>
+
+  <div class="rest-actions">
+    <button type="button" class="minidh-rest-spells" data-tooltip="{{localize 'MINIDH.Magic.Rest.ActeSortsTooltip'}}">{{localize "MINIDH.Magic.Rest.ActeSorts"}}</button>
+    <button type="button" class="minidh-rest-magic" data-tooltip="{{localize 'MINIDH.Magic.Rest.ActeMagieTooltip'}}">{{localize "MINIDH.Magic.Rest.ActeMagie"}}</button>
+    <button type="button" class="minidh-rest-long">{{localize "MINIDH.Magic.Rest.Long"}}</button>
   </div>
 </section>

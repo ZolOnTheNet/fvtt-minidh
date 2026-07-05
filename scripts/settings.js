@@ -69,4 +69,20 @@ export function registerSettings() {
     type: Object,
     default: DEFAULT_XP_TIER_TABLE,
   });
+
+  // Seuil de descente du dé de LOAD : un jet <= seuil fait descendre le dé
+  // d'un cran (d20->d12->...->d4->épuisé). Partie 1/3 (non archivées) : 1-2.
+  // Une version archivée de la Partie 2 cite 1-3 ; laissé configurable.
+  game.settings.register(MODULE_ID, 'loadDiceThreshold', {
+    name: 'MINIDH.Settings.LoadDiceThreshold.Name',
+    hint: 'MINIDH.Settings.LoadDiceThreshold.Hint',
+    scope: 'world',
+    config: true,
+    type: Number,
+    choices: {
+      2: 'MINIDH.Settings.LoadDiceThreshold.OneTwo',
+      3: 'MINIDH.Settings.LoadDiceThreshold.OneThree',
+    },
+    default: 2,
+  });
 }

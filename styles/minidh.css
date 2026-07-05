@@ -19,19 +19,32 @@
 /* LOAD */
 .load-slots {
   list-style: none;
-  margin: 0;
+  margin: 0 0 0.5rem;
   padding: 0;
 }
 
 .load-slot {
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  padding: 2px 0;
+  gap: 0.5rem;
+  padding: 3px 0;
   border-bottom: 1px solid var(--color-border-light-tertiary, #ddd);
 }
 
 .load-slot:last-child {
   border-bottom: none;
+}
+
+.slot-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.slot-controls button,
+.slot-controls a {
+  cursor: pointer;
 }
 
 .load-empty,
@@ -40,33 +53,69 @@
   font-style: italic;
 }
 
-/* Magie */
-.spell-columns {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.5rem;
+.minidh-load-add,
+.minidh-spell-add {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
 }
 
-.spells-available h4,
-.spells-spent h4 {
+.minidh-load-double {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
   font-size: 0.85rem;
-  margin: 0 0 0.25rem;
-  font-weight: bold;
 }
 
-.spells-available ul,
-.spells-spent ul {
+/* Magie */
+.pm-gauge {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.pm-gauge input[type="number"] {
+  width: 3em;
+  text-align: center;
+}
+
+.spell-list {
   list-style: none;
-  margin: 0;
+  margin: 0 0 0.5rem;
   padding: 0;
 }
 
-.spells-available li,
-.spells-spent li {
-  padding: 2px 0;
+.spell-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 3px 0;
+  border-bottom: 1px solid var(--color-border-light-tertiary, #ddd);
 }
 
-.spells-spent li {
+.spell-row:last-child {
+  border-bottom: none;
+}
+
+.spell-row.perdu .spell-name {
   text-decoration: line-through;
   opacity: 0.6;
+}
+
+.spell-status {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+}
+
+.rest-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
 }

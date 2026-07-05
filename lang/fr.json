@@ -20,6 +20,12 @@
       },
       "XpTierTable": {
         "Name": "Table XP → Palier"
+      },
+      "LoadDiceThreshold": {
+        "Name": "Seuil de descente du dé de LOAD",
+        "Hint": "Un jet du dé de ressource inférieur ou égal à ce seuil le fait descendre d'un cran (d20→d12→...→d4→épuisé).",
+        "OneTwo": "1-2 (défaut, Partie 1/3)",
+        "OneThree": "1-3 (variante Partie 2 archivée)"
       }
     },
     "Traits": {
@@ -41,14 +47,48 @@
       }
     },
     "Load": {
-      "Title":    "Équipement (LOAD)",
-      "Capacity": "Capacité",
-      "Empty":    "Aucun équipement découvert"
+      "Title":         "Équipement (LOAD)",
+      "Capacity":      "Capacité",
+      "Empty":         "Aucun équipement découvert",
+      "NewName":       "Nom de la ressource",
+      "DoubleDie":     "Ressource abondante (double dé)",
+      "Add":           "Ajouter",
+      "RollTooltip":   "Lancer le dé de LOAD",
+      "RemoveTooltip": "Retirer",
+      "DiceNowAt":     "dé descendu à d{faces}",
+      "RollFlavor":    "LOAD — {nom}"
     },
     "Magic": {
-      "Title":     "Magie",
-      "Available": "Sorts disponibles",
-      "Spent":     "Sorts épuisés"
+      "Title":                     "Magie",
+      "Available":                 "Disponible",
+      "Spent":                     "Sorts épuisés",
+      "PM":                        "Points de Magie (PM)",
+      "Spontaneous":               "Récup. spontanée",
+      "SpontaneousTooltip":        "Dépense 1 Stress pour récupérer 1d4 PM",
+      "Lost":                      "Perdu",
+      "RecoverActive":             "Récupération active",
+      "NoSpells":                  "Aucun sort suivi",
+      "NewSpellName":              "Nom du sort",
+      "NoLinkedCard":              "— carte de domaine non liée —",
+      "Difficulty":                "Difficulté",
+      "CannotCastLost":            "{nom} est un sort perdu — impossible à lancer avant récupération.",
+      "FumbleFlavor":              "<b>{nom}</b> — Fumble ! Le sort est perdu et un contre-coup se déclenche.",
+      "LostFlavor":                "<b>{nom}</b> — Échec Peur : le sort est perdu jusqu'au prochain repos long.",
+      "Contrecoup":                "Contre-coup arcanique",
+      "NoStressToSpend":           "Aucun point de Stress à dépenser.",
+      "SpontaneousRecovery":       "Récupération spontanée de PM (1 Stress dépensé)",
+      "ActiveRecoverySuccess":     "{nom} — récupération active réussie (Difficulté {difficulty})",
+      "ActiveRecoveryFailure":     "{nom} — récupération active échouée (Difficulté {difficulty}), sort toujours perdu",
+      "RecoverActivePrompt":       "Tentative en combat (perd l'action) ou hors combat (avec Avantage) ?",
+      "RecoverActiveCombat":       "En combat",
+      "RecoverActiveOutOfCombat":  "Hors combat",
+      "Rest": {
+        "ActeSorts":        "Acte : Sorts (repos court)",
+        "ActeSortsTooltip": "1d4+Palier : récupère des sorts perdus en priorité, le reste devient des PM (ou efface du Stress si PM au max)",
+        "ActeMagie":        "Acte : Magie (repos court)",
+        "ActeMagieTooltip": "1d4+Palier PM directement",
+        "Long":             "Repos long (sorts + PM au maximum)"
+      }
     }
   }
 }

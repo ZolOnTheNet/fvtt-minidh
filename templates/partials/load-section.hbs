@@ -7,10 +7,42 @@
     {{#each slots}}
       <li class="load-slot" data-slot-index="{{@index}}">
         <span class="slot-name">{{this.nom}}</span>
-        <span class="slot-dice">{{this.des}}</span>
+        <span class="slot-dice">
+          {{#if this.dice.length}}
+            {{#each this.dice}}d{{this}}{{#unless @last}} + {{/unless}}{{/each}}
+          {{else}}
+            {{localize "MINIDH.Load.Empty"}}
+          {{/if}}
+        </span>
+        <div class="slot-controls">
+          {{#if this.dice.length}}
+            <button type="button" class="minidh-load-roll" data-slot-index="{{@index}}" data-tooltip="{{localize 'MINIDH.Load.RollTooltip'}}">
+              <i class="fa-solid fa-dice"></i>
+            </button>
+          {{/if}}
+          <a class="minidh-load-remove" data-slot-index="{{@index}}" data-tooltip="{{localize 'MINIDH.Load.RemoveTooltip'}}">
+            <i class="fa-solid fa-trash"></i>
+          </a>
+        </div>
       </li>
     {{else}}
       <li class="load-empty">{{localize "MINIDH.Load.Empty"}}</li>
     {{/each}}
   </ul>
+  <form class="minidh-load-add">
+    <input type="text" name="nom" placeholder="{{localize 'MINIDH.Load.NewName'}}" required>
+    <select name="faces">
+      <option value="20">d20</option>
+      <option value="12">d12</option>
+      <option value="10">d10</option>
+      <option value="8">d8</option>
+      <option value="6">d6</option>
+      <option value="4">d4</option>
+    </select>
+    <label class="minidh-load-double">
+      <input type="checkbox" name="double">
+      {{localize "MINIDH.Load.DoubleDie"}}
+    </label>
+    <button type="submit">{{localize "MINIDH.Load.Add"}}</button>
+  </form>
 </section>

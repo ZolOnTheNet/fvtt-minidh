@@ -20,6 +20,12 @@
       },
       "XpTierTable": {
         "Name": "XP → Tier table"
+      },
+      "LoadDiceThreshold": {
+        "Name": "LOAD die downgrade threshold",
+        "Hint": "A resource die roll at or below this threshold drops it one step (d20→d12→...→d4→empty).",
+        "OneTwo": "1-2 (default, Part 1/3)",
+        "OneThree": "1-3 (archived Part 2 variant)"
       }
     },
     "Traits": {
@@ -41,14 +47,48 @@
       }
     },
     "Load": {
-      "Title":    "Equipment (LOAD)",
-      "Capacity": "Capacity",
-      "Empty":    "No equipment discovered yet"
+      "Title":         "Equipment (LOAD)",
+      "Capacity":      "Capacity",
+      "Empty":         "No equipment discovered yet",
+      "NewName":       "Resource name",
+      "DoubleDie":     "Abundant resource (double die)",
+      "Add":           "Add",
+      "RollTooltip":   "Roll the LOAD die",
+      "RemoveTooltip": "Remove",
+      "DiceNowAt":     "die dropped to d{faces}",
+      "RollFlavor":    "LOAD — {nom}"
     },
     "Magic": {
-      "Title":     "Magic",
-      "Available": "Available spells",
-      "Spent":     "Spent spells"
+      "Title":                     "Magic",
+      "Available":                 "Available",
+      "Spent":                     "Spent spells",
+      "PM":                        "Magic Points (PM)",
+      "Spontaneous":               "Spontaneous recovery",
+      "SpontaneousTooltip":        "Spend 1 Stress to recover 1d4 PM",
+      "Lost":                      "Lost",
+      "RecoverActive":             "Active recovery",
+      "NoSpells":                  "No tracked spells",
+      "NewSpellName":              "Spell name",
+      "NoLinkedCard":              "— no linked domain card —",
+      "Difficulty":                "Difficulty",
+      "CannotCastLost":            "{nom} is a lost spell — it cannot be cast until recovered.",
+      "FumbleFlavor":              "<b>{nom}</b> — Fumble! The spell is lost and a backlash triggers.",
+      "LostFlavor":                "<b>{nom}</b> — Fear failure: the spell is lost until the next long rest.",
+      "Contrecoup":                "Arcane backlash",
+      "NoStressToSpend":           "No Stress point available to spend.",
+      "SpontaneousRecovery":       "Spontaneous PM recovery (1 Stress spent)",
+      "ActiveRecoverySuccess":     "{nom} — active recovery succeeded (Difficulty {difficulty})",
+      "ActiveRecoveryFailure":     "{nom} — active recovery failed (Difficulty {difficulty}), spell still lost",
+      "RecoverActivePrompt":       "Attempt in combat (loses your action) or out of combat (with Advantage)?",
+      "RecoverActiveCombat":       "In combat",
+      "RecoverActiveOutOfCombat":  "Out of combat",
+      "Rest": {
+        "ActeSorts":        "Act: Spells (short rest)",
+        "ActeSortsTooltip": "1d4+Tier: recovers lost spells first, remainder becomes PM (or clears Stress if PM is at max)",
+        "ActeMagie":        "Act: Magic (short rest)",
+        "ActeMagieTooltip": "1d4+Tier PM directly",
+        "Long":             "Long rest (spells + PM to max)"
+      }
     }
   }
 }
